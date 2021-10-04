@@ -1,5 +1,4 @@
-
-1. Introduction
+### 1. Introduction
 
 Game Incremental merupakan sebuah game tap-tap game yang dimana player harus men tap-tap coin untuk bias mendapatkan coin dengan cepat namun coin tersebut bias di dapatkan secara Cuma-Cuma dengan menunggu per sekian detik untuk mendapatkan coin secara gratis. 
 1.1. Purpose & Objective
@@ -11,7 +10,7 @@ Pada game ini akan diimplementasikan fitur-fitur berikut :
 • Auto generate coin per sekian detik
 • Membuka achivment dengan coin yang di butuhkan
 
-2. Technical Overview
+### 2. Technical Overview
 
 2.1. Target System Requirements
 Platform/OS: Android 4.1 API Level 16
@@ -38,7 +37,8 @@ Platform	Android Mobile
 Programming Language	C#
 Storage	Firebase
 
-3. Technical Feature
+### 3. Technical Feature
+
 3.1. Fitur Tap-tap dan auto genetaye coin setiap per second
 Penjelasan fitur dan problem yang dihadapi, dan solusinya
 Pada game, object coint harus di tap-tap agar mendapatkan coin yang lebih cepat sehingga dapat membuka achivment dengan cepat, ketika dimainkan
@@ -66,46 +66,12 @@ Game object ini membantu untuk mengetahui sudah berapa auto collect coin yang ak
 3.2.3	Selected Implementation
 Inisiasi game object dengan image sangat digunakan untuk menggambarkan jumlah coin yang auto collect dengan bersifat terus menerus saat game dimainkan
 
-4. Technical Design
+### 4. Technical Design
 4.1. Class Diagram
 {{https://github.com/RizkyHendra/TDD---Chapter-9/blob/main/Untitled%20Diagram.drawio.png|A}}
 
 4.2	Activity Diagram
 {{https://github.com/RizkyHendra/TDD---Chapter-9/blob/main/CLASS%20DAN%20FLOW.drawio(1).png|s}}
 
-5. Administrative Data
-5.1Server
-Item	Value	Note
-Host IP		
-Domain name		
-Username		
-Password		
-5.2	Database
-Item	Value	Note
-Host IP		
-Domain name		
-Server username		
-Sserver password		
-DB username		
-DB password		
-5.3	Other
-Item	Value	Note
-Google store account		
-Apple developer id		
-Username		
-Password		
 
-6	Reusable Codes
-Dokumentasikan seluruh reusable code dalam project bila ada.
-
-6.1	Modul A
-6.1.1	Description
-Modul ini digunakan untuk mengimplementasikan dsb
-Modul ini terdiri dari class bernama 
-
-6.1.2	How to Use
-
-
-7	Other Notes
-Notes lain yang perlu dicatat dalam project yang ada.
  
