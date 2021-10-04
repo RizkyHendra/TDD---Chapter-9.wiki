@@ -68,9 +68,10 @@ Inisiasi game object dengan image sangat digunakan untuk menggambarkan jumlah co
 
 4. Technical Design
 4.1. Class Diagram
-{{https://github.com/RizkyHendra/TDD---Chapter-9/blob/main/CLASS%20DAN%20FLOW.drawio(1).png|s}}
+{{https://github.com/RizkyHendra/TDD---Chapter-9/blob/main/Untitled%20Diagram.drawio.png|A}}
+
 4.2	Activity Diagram
-file:///C:/Users/Rizky/Downloads/Untitled%20Diagram.drawio.png
+{{https://github.com/RizkyHendra/TDD---Chapter-9/blob/main/CLASS%20DAN%20FLOW.drawio(1).png|s}}
 
 5. Administrative Data
 5.1Server
