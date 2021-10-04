@@ -1,3 +1,12 @@
+
+### Technical Design Document [Game Incremental]
+***
+### Content version history
+
+Time            Ver Author                     Changes/improvement
+
+05 – 10 – 2021	0.0 Rizky Hendra Saputra	Initial Document
+
 ### 1. Introduction
 
 Game Incremental merupakan sebuah game tap-tap game yang dimana player harus men tap-tap coin untuk bias mendapatkan coin dengan cepat namun coin tersebut bias di dapatkan secara Cuma-Cuma dengan menunggu per sekian detik untuk mendapatkan coin secara gratis. 
