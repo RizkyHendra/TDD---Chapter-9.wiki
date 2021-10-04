@@ -68,7 +68,7 @@ Inisiasi game object dengan image sangat digunakan untuk menggambarkan jumlah co
 
 4. Technical Design
 4.1. Class Diagram
-file:///C:/Users/Rizky/Downloads/CLASS%20DAN%20FLOW.drawio(1).png
+https://github.com/RizkyHendra/TDD---Chapter-9/blob/main/CLASS%20DAN%20FLOW.drawio(1).png
 4.2	Activity Diagram
 file:///C:/Users/Rizky/Downloads/Untitled%20Diagram.drawio.png
 
