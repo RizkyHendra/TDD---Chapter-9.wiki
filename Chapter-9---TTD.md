@@ -1,9 +1,11 @@
 ### 1. Introduction
 
 Game Incremental merupakan sebuah game tap-tap game yang dimana player harus men tap-tap coin untuk bias mendapatkan coin dengan cepat namun coin tersebut bias di dapatkan secara Cuma-Cuma dengan menunggu per sekian detik untuk mendapatkan coin secara gratis. 
+
 1.1. Purpose & Objective
 Game Incremental ditargetkan untuk pemain yang sulit meluangkan waktunya untuk bermain game, terutama dengan game berjenis idle yang dapat dimainkan di sela waktu yang sangat sempit.
 Target utama dalam game ini adalah untuk mendapatkan coin sebanyak-banyaknya untuk membuka achivment sesuai gold yang dibutuhkan.
+
 1.2. Project Scope
 Pada game ini akan diimplementasikan fitur-fitur berikut :
 • Game idle yang akan berjalan di belakang layer
