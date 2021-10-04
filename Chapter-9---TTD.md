@@ -86,6 +86,7 @@ objek selesai digunakan, maka objek akan dikembalikan ke dalam pools agar dapat 
 kebutuhan yang mendatang. 
  
 Modul ini terdiri dari sebuah class bernama ObjectPools.cs. 
+
 6. Referensi Project ada di  https://github.com/RizkyHendraSaputra/Firebase.git di brach local dan cloud
 
 
