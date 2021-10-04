@@ -73,5 +73,20 @@ Inisiasi game object dengan image sangat digunakan untuk menggambarkan jumlah co
 4.2	Activity Diagram
 ![Activity](https://github.com/RizkyHendra/TDD---Chapter-9/blob/main/CLASS%20DAN%20FLOW.drawio(1).png)
 
+5  Reusable Codes 
+Dokumentasikan seluruh reusable code dalam project bila ada. 
+ 
+5.1 Object Pools module 
+5.1.1 Description 
+Modul ini digunakan untuk mengimplementasikan konsep object pooling. Misalkan object pooling untuk 
+game object meteor pada Space Shooter tutorial Unity. Modul ini dapat menginisiasi objek sejumlah N 
+(bergantung pada nilai yang dimasukkan oleh developer), kemudian menentukan apakah pools akan 
+terus bertambah jika objek yang dibutuhkan melebihi jumlah objek yang terdapat dalam pools. Setelah 
+objek selesai digunakan, maka objek akan dikembalikan ke dalam pools agar dapat digunakan untuk 
+kebutuhan yang mendatang. 
+ 
+Modul ini terdiri dari sebuah class bernama ObjectPools.cs. 
+6. Referensi Project ada di  https://github.com/RizkyHendraSaputra/Firebase.git di brach local dan cloud
+
 
  
