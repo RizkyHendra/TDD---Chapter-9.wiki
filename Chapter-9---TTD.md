@@ -71,7 +71,7 @@ Inisiasi game object dengan image sangat digunakan untuk menggambarkan jumlah co
 ![Diagram](https://github.com/RizkyHendra/TDD---Chapter-9/blob/main/Untitled%20Diagram.drawio.png)
 
 4.2	Activity Diagram
-{{https://github.com/RizkyHendra/TDD---Chapter-9/blob/main/CLASS%20DAN%20FLOW.drawio(1).png|s}}
+![Activity](https://github.com/RizkyHendra/TDD---Chapter-9/blob/main/CLASS%20DAN%20FLOW.drawio(1).png)
 
 
  
