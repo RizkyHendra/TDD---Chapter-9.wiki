@@ -3,7 +3,7 @@
 ***
 ### Content version history
 
-Time            Ver Author                     Changes/improvement
+Time            | Ver Author                    | Changes/improvement
 
 05 – 10 – 2021	0.0 Rizky Hendra Saputra	Initial Document
 
