@@ -33,29 +33,38 @@ Pada game ini akan diimplementasikan fitur-fitur berikut :
 ### 2. Technical Overview
 
 2.1. Target System Requirements
-Platform/OS: Android 4.1 API Level 16
-RAM: 512MB
+### Platform/OS: Android 4.1 API Level 16 RAM: 512MB 
 
 2.2. Tools Used
-Users	Tool	Use
-Prog	Unity	Ver 2018.3.3f1
-Prog	Andoid Sdk	Jdk 2020.3
+### | Users	| Tool	| Use |
+--------------------------
+| Prog | Unity | Ver 2018.3.3f1 |
+------------------------------
+| Prog | Andoid Sdk | Jdk 2020.3 |
+---------------------------------------
 
 2.3. Engines & Middleware
 di game ini dibuat menggunakan unity 2d game engine.
 
 2.4. File Format
-File type	Extension	Description
-Depedency	Meta	Tools
-Assets	.png	Image use in game
-Code	.cs	Game Script
+--------------------------------------
+| File type | Extension | Description | 
+--------------------------------------------
+| Depedency | Meta | Tools | 
+----------------------------------------
+| Assets | .png | Image use in game |
+----------------------------------------
+| Code | .cs | Game Script |
+-------------------------------------------
 
-2.5	Technical Code
-2.5.1	Technical specification
-Type	Description
-Platform	Android Mobile
-Programming Language	C#
-Storage	Firebase
+### 2.5	Technical Code
+### 2.5.1	Technical specification
+| Type	| Description |
+----------------------------
+| Platform  = Android Mobile |
+--------------------------------
+| Programming Language = C# |
+-----------------------------------
 
 ### 3. Technical Feature
 
