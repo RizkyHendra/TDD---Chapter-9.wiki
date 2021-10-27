@@ -4,7 +4,7 @@
 ### Content version history
 
 | Time            | Ver Author                    | Changes/improvement
-
+-----------------------------------------------------------------------
 | 05 – 10 – 2021	| 0.0 | Rizky Hendra Saputra	| Initial Document
 | 07 - 10 - 2021  | 0.1 | Rizky Hendra Saputra    | Update Skill Boost Yellow Bird
 | 07 - 10 - 2021  | 0.2 | Rizky Hendra Saputra    | Update Skill Boom Earth Bird
